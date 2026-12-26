@@ -1,6 +1,6 @@
 # Ruiqi Wang · CasomTheseus
 
-Software Engineering student @ Xidian University.
+Software Engineering Student @ Xidian University.
 
 ## Contribution Snake
 
